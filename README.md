@@ -1,4 +1,5 @@
 # Number Guessing Game 
+live link :- https://number-guessing-game-568.netlify.app/
 
 A simple and interactive number guessing game built using JavaScript.
 
