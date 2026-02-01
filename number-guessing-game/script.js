@@ -33,13 +33,13 @@ form.addEventListener("submit", (event) => {
 
     // Check guess
     if (guess === randomNumber) {
-        resultMessage.textContent = "🎉 Correct! You guessed it!";
+        resultMessage.textContent = " Correct! You guessed it!";
         resultMessage.classList.add("correct");
         gnum.disabled = true;
         form.querySelector("button").disabled = true;
     } 
     else if (guess < randomNumber) {
-        resultMessage.textContent = "⬆️ Too low! Try again.";
+        resultMessage.textContent = " Too low! Try again.";
         resultMessage.classList.add("too-low");
 
         // Shake input for wrong guess
@@ -48,7 +48,7 @@ form.addEventListener("submit", (event) => {
         setTimeout(() => gnum.classList.remove("shake"), 300);
     } 
     else if (guess > randomNumber) {
-        resultMessage.textContent = "⬇️ Too high! Try again.";
+        resultMessage.textContent = "Too high! Try again.";
         resultMessage.classList.add("too-high");
 
         // Shake input for wrong guess
@@ -59,7 +59,7 @@ form.addEventListener("submit", (event) => {
 
     // Game over check
     if (remainingGuess === 0 && guess !== randomNumber) {
-        resultMessage.textContent = `❌ Game Over! The number was ${randomNumber}`;
+        resultMessage.textContent = ` Game Over! The number was ${randomNumber}`;
         resultMessage.classList.add("game-over");
         gnum.disabled = true;
         form.querySelector("button").disabled = true;
@@ -83,3 +83,4 @@ rBtn.addEventListener("click", () => {
 
     console.log("New game started! Random number:", randomNumber); // optional for testing
 });
+
